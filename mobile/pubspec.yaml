@@ -1,0 +1,48 @@
+name: stock_management
+description: Application de gestion de stock pour commerçants
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State management
+  provider: ^6.1.1
+  
+  # HTTP requests
+  http: ^1.1.2
+  
+  # Local storage
+  shared_preferences: ^2.2.2
+  
+  # Charts
+  fl_chart: ^0.65.0
+  
+  # Icons
+  cupertino_icons: ^1.0.6
+  
+  # PDF generation
+  pdf: ^3.10.7
+  printing: ^5.11.1
+  
+  # Excel export
+  excel: ^4.0.2
+  
+  # File handling
+  path_provider: ^2.1.1
+  open_file: ^3.3.2
+  
+  # Date formatting
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
